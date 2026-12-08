@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>🎉 HAPPY BIRTHDAY!! 🔥</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Fredoka:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Dynamic Rave / Disco Background -->
+  <div id="rave-bg" aria-hidden="true"></div>
+  <div id="strobe-flash" aria-hidden="true"></div>
+
+  <!-- Fullscreen Party Effects Canvas (lasers, spotlights, equalizer, confetti, fireworks, emojis) -->
+  <canvas id="party-canvas" aria-hidden="true"></canvas>
+
+  <!-- Main Shaking Stage -->
+  <main id="stage">
+    <!-- 3 Continuously Spinning & Randomly Moving Photos -->
+    <div id="photos-layer">
+      <div class="fly-photo" data-index="0">
+        <div class="photo-frame">
+          <img src="assets/photo-1.jpg" alt="Birthday Star 1" draggable="false" />
+        </div>
+      </div>
+      <div class="fly-photo" data-index="1">
+        <div class="photo-frame">
+          <img src="assets/photo-2.jpg" alt="Birthday Star 2" draggable="false" />
+        </div>
+      </div>
+      <div class="fly-photo" data-index="2">
+        <div class="photo-frame">
+          <img src="assets/photo-3.jpg" alt="Birthday Star 3" draggable="false" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Giant Center Zooming HAPPY BIRTHDAY Text -->
+    <section class="hero-center" aria-label="Happy Birthday">
+      <div id="birthday-wrap">
+        <div class="top-icons" aria-hidden="true">🎉 🎂 🥳</div>
+        <h1 id="birthday-text">
+          <span class="line line-1" data-text="HAPPY">HAPPY</span>
+          <span class="line line-2" data-text="BIRTHDAY">BIRTHDAY</span>
+        </h1>
+        <div class="sub-icons" aria-hidden="true">🔥 🪩 💥 🍾 ⚡</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Discreet Top-Right Controls -->
+  <div class="hud-controls">
+    <button id="btn-music" class="hud-btn" type="button" title="Bật / Tắt nhạc">🔊 Nhạc</button>
+    <button id="btn-strobe" class="hud-btn active" type="button" title="Bật / Tắt chớp đèn">⚡ Chớp</button>
+    <button id="btn-boom" class="hud-btn" type="button" title="Bắn pháo hoa!">💥 Quẩy!</button>
+  </div>
+
+  <!-- Autoplay Unlock Banner (only visible if browser blocks unmuted autoplay) -->
+  <div id="autoplay-banner" class="hidden" role="button" tabindex="0">
+    <span class="banner-pulse">🔊 CHẠM BẤT KỲ ĐÂU ĐỂ BẬT NHẠC QUẨY! 🎉🔥</span>
+  </div>
+
+  <!-- Background Hardtekk Music -->
+  <audio id="bg-music" src="assets/music.mp3" autoplay loop preload="auto" playsinline></audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
